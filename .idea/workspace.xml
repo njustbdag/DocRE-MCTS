@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5aaa2ee7-1b2d-4a0f-88d4-c9d9440e0efe" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="FlaskConsoleOptions" custom-start-script="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))">
+    <envs>
+      <env key="FLASK_APP" value="app" />
+    </envs>
+    <option name="myCustomStartScript" value="import sys&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;from flask.cli import ScriptInfo&#10;locals().update(ScriptInfo(create_app=None).load_app().make_shell_context())&#10;print(&quot;Python %s on %s\nApp: %s [%s]\nInstance: %s&quot; % (sys.version, sys.platform, app.import_name, app.env, app.instance_path))" />
+    <option name="myEnvs">
+      <map>
+        <entry key="FLASK_APP" value="app" />
+      </map>
+    </option>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2YiTQEfNOJ1Bvt2vJxBGy7gmr4z" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.10.21.executor&quot;: &quot;Run&quot;,
+    &quot;Python.agent.executor&quot;: &quot;Run&quot;,
+    &quot;Python.f1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.model_download.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_train_stage_relation_data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_train_stage_relation_data_1022.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_train_stage_relation_data_superclass.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_train_stage_reward_docred.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_train_stage_simulate_docred.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_train_stage_simulate_docred_entity_only_action_P17.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prepare_train_stage_simulate_docred_only_action.executor&quot;: &quot;Run&quot;,
+    &quot;Python.prompt_construct.executor&quot;: &quot;Run&quot;,
+    &quot;Python.rel_to_id.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_explore.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_explore_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_relation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.run_relation_hc.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;true&quot;,
+    &quot;credentialsType com.jetbrains.python.remote.PyCreateRemoteInterpreterDialog$PyCreateRemoteSdkForm&quot;: &quot;Web Deployment&quot;,
+    &quot;database.data.extractors.current.export.id&quot;: &quot;Comma-separated (CSV)_id&quot;,
+    &quot;database.data.extractors.current.id&quot;: &quot;Comma-separated (CSV)_id&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/code/AutoRE-main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\DocRE-mcts\util" />
+      <recent name="D:\DocRE-mcts" />
+      <recent name="D:\code\DocRE-ICL-log\util" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.gather_facts">
+    <configuration name="gather_facts" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DocRE-MCTS" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/util" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/util/gather_facts.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="prepare_relation_data" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DocRE-MCTS" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/util" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/util/prepare_relation_data.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="prepare_simulate_data" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DocRE-MCTS" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/util" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/util/prepare_simulate_data.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="preprocess_docs" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="DocRE-MCTS" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/util" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/util/preprocess_docs.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.gather_facts" />
+        <item itemvalue="Python.preprocess_docs" />
+        <item itemvalue="Python.prepare_simulate_data" />
+        <item itemvalue="Python.prepare_relation_data" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-PY-241.14494.241" />
+        <option value="bundled-python-sdk-0509580d9d50-28c9f5db9ffe-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.14494.241" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5aaa2ee7-1b2d-4a0f-88d4-c9d9440e0efe" name="Changes" comment="" />
+      <created>1701007381993</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1701007381993</updated>
+      <workItem from="1701007383439" duration="3934000" />
+      <workItem from="1701056166290" duration="1342000" />
+      <workItem from="1701070410761" duration="7000" />
+      <workItem from="1701072555022" duration="8542000" />
+      <workItem from="1701150537062" duration="1521000" />
+      <workItem from="1701152076288" duration="4741000" />
+      <workItem from="1701157116532" duration="9635000" />
+      <workItem from="1701226004875" duration="4733000" />
+      <workItem from="1701234600860" duration="3316000" />
+      <workItem from="1702022976981" duration="751000" />
+      <workItem from="1702024024403" duration="8371000" />
+      <workItem from="1702349653028" duration="12718000" />
+      <workItem from="1702438642488" duration="3173000" />
+      <workItem from="1702459091089" duration="60000" />
+      <workItem from="1702708111234" duration="2072000" />
+      <workItem from="1702791526502" duration="7221000" />
+      <workItem from="1702953224119" duration="2274000" />
+      <workItem from="1702955974134" duration="10546000" />
+      <workItem from="1702969663421" duration="1558000" />
+      <workItem from="1702971643006" duration="9806000" />
+      <workItem from="1703039983257" duration="19853000" />
+      <workItem from="1703064724951" duration="3544000" />
+      <workItem from="1703136847765" duration="10368000" />
+      <workItem from="1703247640966" duration="20000" />
+      <workItem from="1703474490665" duration="9194000" />
+      <workItem from="1703573269033" duration="8226000" />
+      <workItem from="1703643405606" duration="20837000" />
+      <workItem from="1703730484954" duration="16694000" />
+      <workItem from="1704162046373" duration="9172000" />
+      <workItem from="1704178395986" duration="5127000" />
+      <workItem from="1704249747401" duration="2342000" />
+      <workItem from="1704260640528" duration="9271000" />
+      <workItem from="1704271946290" duration="6000" />
+      <workItem from="1704337056509" duration="2977000" />
+      <workItem from="1704352306397" duration="596000" />
+      <workItem from="1704423056866" duration="3695000" />
+      <workItem from="1704468682425" duration="88000" />
+      <workItem from="1704468907709" duration="4024000" />
+      <workItem from="1704533705740" duration="1645000" />
+      <workItem from="1704535531562" duration="4185000" />
+      <workItem from="1704637227961" duration="2157000" />
+      <workItem from="1704702164098" duration="936000" />
+      <workItem from="1704768612902" duration="5187000" />
+      <workItem from="1704795545050" duration="2705000" />
+      <workItem from="1704798273141" duration="237000" />
+      <workItem from="1704854442054" duration="15882000" />
+      <workItem from="1705028475082" duration="6491000" />
+      <workItem from="1705283912561" duration="18748000" />
+      <workItem from="1705371953727" duration="9232000" />
+      <workItem from="1705386584496" duration="2937000" />
+      <workItem from="1705390679647" duration="1154000" />
+      <workItem from="1705400709992" duration="1466000" />
+      <workItem from="1705632499705" duration="20026000" />
+      <workItem from="1705676806743" duration="6263000" />
+      <workItem from="1705719888568" duration="24047000" />
+      <workItem from="1705807348468" duration="14193000" />
+      <workItem from="1705823999441" duration="3494000" />
+      <workItem from="1705827577730" duration="192000" />
+      <workItem from="1705838398556" duration="3164000" />
+      <workItem from="1705843166861" duration="358000" />
+      <workItem from="1705844820561" duration="9889000" />
+      <workItem from="1705892431164" duration="6667000" />
+      <workItem from="1705907077138" duration="6075000" />
+      <workItem from="1705914403837" duration="20000" />
+      <workItem from="1705914813106" duration="153000" />
+      <workItem from="1705914993837" duration="1216000" />
+      <workItem from="1705922583177" duration="15434000" />
+      <workItem from="1706092046466" duration="2971000" />
+      <workItem from="1706163305006" duration="82000" />
+      <workItem from="1706168373164" duration="189000" />
+      <workItem from="1706349124027" duration="2046000" />
+      <workItem from="1706507545935" duration="9049000" />
+      <workItem from="1706691918157" duration="51000" />
+      <workItem from="1706699937885" duration="5288000" />
+      <workItem from="1706756686779" duration="461000" />
+      <workItem from="1706767004161" duration="227000" />
+      <workItem from="1706771085560" duration="1156000" />
+      <workItem from="1706802851456" duration="596000" />
+      <workItem from="1706845673006" duration="1235000" />
+      <workItem from="1706866986539" duration="11893000" />
+      <workItem from="1706960551522" duration="3651000" />
+      <workItem from="1707149720487" duration="1680000" />
+      <workItem from="1707194209115" duration="11064000" />
+      <workItem from="1707277151481" duration="21530000" />
+      <workItem from="1707368653771" duration="12567000" />
+      <workItem from="1707534945546" duration="28993000" />
+      <workItem from="1707618818286" duration="12142000" />
+      <workItem from="1707708136661" duration="22186000" />
+      <workItem from="1707736984208" duration="10278000" />
+      <workItem from="1707747343124" duration="8221000" />
+      <workItem from="1707794736952" duration="37478000" />
+      <workItem from="1707838172123" duration="1688000" />
+      <workItem from="1707881293369" duration="28000" />
+      <workItem from="1707899484741" duration="5082000" />
+      <workItem from="1707919742896" duration="34000" />
+      <workItem from="1707966961359" duration="10682000" />
+      <workItem from="1707978941334" duration="3450000" />
+      <workItem from="1707982681597" duration="24434000" />
+      <workItem from="1708017997590" duration="4861000" />
+      <workItem from="1708067785241" duration="208000" />
+      <workItem from="1708079802125" duration="1205000" />
+      <workItem from="1708231238875" duration="277000" />
+      <workItem from="1708312142640" duration="58000" />
+      <workItem from="1708312411191" duration="1399000" />
+      <workItem from="1708357187906" duration="1216000" />
+      <workItem from="1708411117755" duration="1201000" />
+      <workItem from="1708442660591" duration="164000" />
+      <workItem from="1708488063805" duration="9000" />
+      <workItem from="1708488921257" duration="1688000" />
+      <workItem from="1708509377328" duration="1793000" />
+      <workItem from="1708518444056" duration="182000" />
+      <workItem from="1711454132312" duration="6883000" />
+      <workItem from="1711694712592" duration="11095000" />
+      <workItem from="1711721574204" duration="7460000" />
+      <workItem from="1711767759697" duration="15420000" />
+      <workItem from="1711802018080" duration="8057000" />
+      <workItem from="1711818257954" duration="3418000" />
+      <workItem from="1711855961954" duration="31990000" />
+      <workItem from="1711938165989" duration="6438000" />
+      <workItem from="1711957582236" duration="11754000" />
+      <workItem from="1712106601304" duration="24822000" />
+      <workItem from="1712161528667" duration="1230000" />
+      <workItem from="1712288668776" duration="4282000" />
+      <workItem from="1712383193276" duration="31000" />
+      <workItem from="1712587869691" duration="674000" />
+      <workItem from="1712836972317" duration="269000" />
+      <workItem from="1712838168695" duration="889000" />
+      <workItem from="1712992010877" duration="10000" />
+      <workItem from="1713030001811" duration="646000" />
+      <workItem from="1713098648284" duration="3709000" />
+      <workItem from="1713143404805" duration="17215000" />
+      <workItem from="1713182376524" duration="2857000" />
+      <workItem from="1713258783683" duration="598000" />
+      <workItem from="1713321451007" duration="15000" />
+      <workItem from="1713439293336" duration="2726000" />
+      <workItem from="1713493982347" duration="32000" />
+      <workItem from="1713506846125" duration="449000" />
+      <workItem from="1713622257371" duration="1845000" />
+      <workItem from="1714188015277" duration="7310000" />
+      <workItem from="1714206451178" duration="18633000" />
+      <workItem from="1714277294874" duration="3706000" />
+      <workItem from="1714283894717" duration="2151000" />
+      <workItem from="1714286381392" duration="723000" />
+      <workItem from="1714287232968" duration="2437000" />
+      <workItem from="1714289974225" duration="67000" />
+      <workItem from="1714293290111" duration="212000" />
+      <workItem from="1714293904923" duration="7115000" />
+      <workItem from="1714303038193" duration="121000" />
+      <workItem from="1714303202006" duration="7662000" />
+      <workItem from="1714312210571" duration="6191000" />
+      <workItem from="1714320897478" duration="1164000" />
+      <workItem from="1714360137202" duration="11531000" />
+      <workItem from="1714373189942" duration="26698000" />
+      <workItem from="1714409027836" duration="695000" />
+      <workItem from="1714446391303" duration="6393000" />
+      <workItem from="1714457101466" duration="608000" />
+      <workItem from="1714458453959" duration="204000" />
+      <workItem from="1714460075265" duration="1290000" />
+      <workItem from="1714474947540" duration="558000" />
+      <workItem from="1714665207046" duration="2269000" />
+      <workItem from="1714669041059" duration="38000" />
+      <workItem from="1714703955007" duration="108000" />
+      <workItem from="1715405707697" duration="304000" />
+      <workItem from="1716345389397" duration="46000" />
+      <workItem from="1716373618598" duration="91000" />
+      <workItem from="1716374317374" duration="171000" />
+      <workItem from="1716382872931" duration="2690000" />
+      <workItem from="1716385589566" duration="7323000" />
+      <workItem from="1716425259111" duration="11875000" />
+      <workItem from="1716463428418" duration="14039000" />
+      <workItem from="1716603907212" duration="37810000" />
+      <workItem from="1716693308563" duration="1870000" />
+      <workItem from="1716704184047" duration="826000" />
+      <workItem from="1716705064395" duration="845000" />
+      <workItem from="1716706525884" duration="6512000" />
+      <workItem from="1716715288201" duration="1824000" />
+      <workItem from="1716734245713" duration="4864000" />
+      <workItem from="1716774078393" duration="5408000" />
+      <workItem from="1716783241272" duration="200000" />
+      <workItem from="1716792440373" duration="4215000" />
+      <workItem from="1716796796523" duration="19112000" />
+      <workItem from="1716827939227" duration="126000" />
+      <workItem from="1716858631520" duration="2009000" />
+      <workItem from="1716878510468" duration="11374000" />
+      <workItem from="1716910896717" duration="466000" />
+      <workItem from="1716911493295" duration="232000" />
+      <workItem from="1716911782324" duration="962000" />
+      <workItem from="1716913487015" duration="2999000" />
+      <workItem from="1716947794746" duration="4000" />
+      <workItem from="1716949606558" duration="6187000" />
+      <workItem from="1716956907440" duration="7355000" />
+      <workItem from="1717164138005" duration="2817000" />
+      <workItem from="1717208873736" duration="1880000" />
+      <workItem from="1717225369452" duration="1419000" />
+      <workItem from="1717242856418" duration="2454000" />
+      <workItem from="1717249879100" duration="3832000" />
+      <workItem from="1717298243798" duration="4662000" />
+      <workItem from="1717319321149" duration="9745000" />
+      <workItem from="1717382323073" duration="7182000" />
+      <workItem from="1717463768912" duration="23042000" />
+      <workItem from="1717650684615" duration="1397000" />
+      <workItem from="1717652320785" duration="6767000" />
+      <workItem from="1717670339481" duration="5987000" />
+      <workItem from="1717684612522" duration="54000" />
+      <workItem from="1717684732039" duration="7526000" />
+      <workItem from="1717693895872" duration="1237000" />
+      <workItem from="1717728511711" duration="6171000" />
+      <workItem from="1717761409857" duration="14553000" />
+      <workItem from="1717816367732" duration="36166000" />
+      <workItem from="1717899425640" duration="4428000" />
+      <workItem from="1717915742794" duration="1799000" />
+      <workItem from="1717940443688" duration="12717000" />
+      <workItem from="1717988245359" duration="333000" />
+      <workItem from="1717988598509" duration="1709000" />
+      <workItem from="1717990452937" duration="3744000" />
+      <workItem from="1717994722281" duration="2306000" />
+      <workItem from="1718010068341" duration="11239000" />
+      <workItem from="1718034308879" duration="1238000" />
+      <workItem from="1718035732949" duration="1344000" />
+      <workItem from="1718081804283" duration="144000" />
+      <workItem from="1718081975937" duration="330000" />
+      <workItem from="1718098090746" duration="4850000" />
+      <workItem from="1718109736192" duration="9143000" />
+      <workItem from="1718159866572" duration="7732000" />
+      <workItem from="1718173199578" duration="5000" />
+      <workItem from="1718186412619" duration="2098000" />
+      <workItem from="1718191263025" duration="1052000" />
+      <workItem from="1718202286696" duration="4315000" />
+      <workItem from="1718282617077" duration="914000" />
+      <workItem from="1718283560026" duration="1406000" />
+      <workItem from="1718284983245" duration="11369000" />
+      <workItem from="1718330869420" duration="5445000" />
+      <workItem from="1718354485165" duration="4000" />
+      <workItem from="1718355578690" duration="11000" />
+      <workItem from="1718364449398" duration="11374000" />
+      <workItem from="1718377036458" duration="340000" />
+      <workItem from="1718378091983" duration="3851000" />
+      <workItem from="1718428551807" duration="4607000" />
+      <workItem from="1718459108936" duration="23000" />
+      <workItem from="1718461319554" duration="894000" />
+      <workItem from="1718462413121" duration="6469000" />
+      <workItem from="1718473682561" duration="8017000" />
+      <workItem from="1718806700815" duration="138000" />
+      <workItem from="1718807396354" duration="2134000" />
+      <workItem from="1718809550362" duration="13000" />
+      <workItem from="1718813623485" duration="492000" />
+      <workItem from="1718850179494" duration="57000" />
+      <workItem from="1722240850993" duration="1852000" />
+      <workItem from="1722301081169" duration="6534000" />
+      <workItem from="1722352846961" duration="9078000" />
+      <workItem from="1722389047377" duration="51000" />
+      <workItem from="1722410546223" duration="571000" />
+      <workItem from="1722474762729" duration="12607000" />
+      <workItem from="1722498422765" duration="1732000" />
+      <workItem from="1722504396561" duration="1212000" />
+      <workItem from="1722560801553" duration="246000" />
+      <workItem from="1722577275786" duration="8626000" />
+      <workItem from="1722654753668" duration="1042000" />
+      <workItem from="1722684084024" duration="1177000" />
+      <workItem from="1722741991760" duration="4969000" />
+      <workItem from="1722778448290" duration="303000" />
+      <workItem from="1722820223371" duration="920000" />
+      <workItem from="1723012268752" duration="693000" />
+      <workItem from="1723424064967" duration="5427000" />
+      <workItem from="1723441092358" duration="20000" />
+      <workItem from="1723454635929" duration="2473000" />
+      <workItem from="1723509636764" duration="10077000" />
+      <workItem from="1723535017037" duration="7000" />
+      <workItem from="1723596364495" duration="2160000" />
+      <workItem from="1723599197190" duration="7921000" />
+      <workItem from="1723732069508" duration="7500000" />
+      <workItem from="1723782941701" duration="80000" />
+      <workItem from="1723805412828" duration="862000" />
+      <workItem from="1723970556998" duration="2429000" />
+      <workItem from="1724071574667" duration="4492000" />
+      <workItem from="1724125641255" duration="89000" />
+      <workItem from="1724125773373" duration="330000" />
+      <workItem from="1724133196254" duration="30000" />
+      <workItem from="1724135074875" duration="325000" />
+      <workItem from="1725012708379" duration="1914000" />
+      <workItem from="1730133844662" duration="1297000" />
+      <workItem from="1731255828769" duration="642000" />
+      <workItem from="1733750565582" duration="38000" />
+      <workItem from="1733833409219" duration="831000" />
+      <workItem from="1733834254129" duration="1867000" />
+      <workItem from="1733845028854" duration="1805000" />
+      <workItem from="1733884572591" duration="10862000" />
+      <workItem from="1733906271896" duration="3007000" />
+      <workItem from="1733914779952" duration="3612000" />
+      <workItem from="1733972986757" duration="50000" />
+      <workItem from="1733973388335" duration="2635000" />
+      <workItem from="1733982325672" duration="10568000" />
+      <workItem from="1734013378021" duration="5864000" />
+      <workItem from="1734055586021" duration="6071000" />
+      <workItem from="1734100710870" duration="6365000" />
+      <workItem from="1734176850319" duration="6481000" />
+      <workItem from="1734184117154" duration="7429000" />
+      <workItem from="1734192659045" duration="804000" />
+      <workItem from="1734230337005" duration="7642000" />
+      <workItem from="1734249716870" duration="375000" />
+      <workItem from="1734250715116" duration="17265000" />
+      <workItem from="1734277463583" duration="2183000" />
+      <workItem from="1734338032289" duration="705000" />
+      <workItem from="1734340407122" duration="2403000" />
+      <workItem from="1734351352670" duration="4046000" />
+      <workItem from="1734360969765" duration="3953000" />
+      <workItem from="1734403045588" duration="25864000" />
+      <workItem from="1734442923930" duration="9275000" />
+      <workItem from="1734491965950" duration="805000" />
+      <workItem from="1734494676757" duration="8000" />
+      <workItem from="1734530020962" duration="5557000" />
+      <workItem from="1734540239933" duration="301000" />
+      <workItem from="1734540930326" duration="522000" />
+      <workItem from="1734578858250" duration="1091000" />
+      <workItem from="1734583719750" duration="2599000" />
+      <workItem from="1734587601313" duration="1205000" />
+      <workItem from="1734589039988" duration="54000" />
+      <workItem from="1734589309903" duration="2957000" />
+      <workItem from="1734871496979" duration="584000" />
+      <workItem from="1734881549724" duration="855000" />
+      <workItem from="1734918578174" duration="203000" />
+      <workItem from="1734919273146" duration="116000" />
+      <workItem from="1734920886470" duration="35000" />
+      <workItem from="1734921330627" duration="9128000" />
+      <workItem from="1734944420783" duration="4000" />
+      <workItem from="1734960749366" duration="3408000" />
+      <workItem from="1735028012939" duration="3000" />
+      <workItem from="1735028917495" duration="26036000" />
+      <workItem from="1735096449450" duration="12000" />
+      <workItem from="1735110526665" duration="11478000" />
+      <workItem from="1735123894279" duration="5738000" />
+      <workItem from="1735132640714" duration="7628000" />
+      <workItem from="1735146327168" duration="12000" />
+      <workItem from="1735191128673" duration="681000" />
+      <workItem from="1735202711181" duration="2846000" />
+      <workItem from="1735211091162" duration="3440000" />
+      <workItem from="1735220644481" duration="869000" />
+      <workItem from="1735221639879" duration="7000" />
+      <workItem from="1735221665948" duration="1567000" />
+      <workItem from="1735228734859" duration="1851000" />
+      <workItem from="1735262858787" duration="5949000" />
+      <workItem from="1735282061326" duration="6110000" />
+      <workItem from="1735354725966" duration="769000" />
+      <workItem from="1735442654011" duration="177000" />
+      <workItem from="1735828850808" duration="1444000" />
+      <workItem from="1735876227301" duration="1409000" />
+      <workItem from="1735904884274" duration="1751000" />
+      <workItem from="1736141388116" duration="3000" />
+      <workItem from="1736305383478" duration="2728000" />
+      <workItem from="1736398660535" duration="8033000" />
+      <workItem from="1736498473558" duration="4104000" />
+      <workItem from="1740992749381" duration="2157000" />
+      <workItem from="1741250945409" duration="22000" />
+      <workItem from="1741252502581" duration="3240000" />
+      <workItem from="1741337919487" duration="4798000" />
+      <workItem from="1741590536094" duration="57000" />
+      <workItem from="1741599484983" duration="4618000" />
+      <workItem from="1741696453603" duration="4298000" />
+      <workItem from="1741752508514" duration="755000" />
+      <workItem from="1741756317735" duration="7514000" />
+      <workItem from="1741838454975" duration="38783000" />
+      <workItem from="1743038720194" duration="12470000" />
+      <workItem from="1743141542848" duration="18861000" />
+      <workItem from="1743163610194" duration="5846000" />
+      <workItem from="1743227745598" duration="6251000" />
+      <workItem from="1743234997062" duration="6003000" />
+      <workItem from="1743309523682" duration="2649000" />
+      <workItem from="1743395151214" duration="28000" />
+      <workItem from="1744009099116" duration="2895000" />
+      <workItem from="1744560033885" duration="79000" />
+      <workItem from="1745162286606" duration="9000" />
+      <workItem from="1745221080985" duration="1796000" />
+      <workItem from="1745424646697" duration="2591000" />
+      <workItem from="1745428105433" duration="2574000" />
+      <workItem from="1745505261062" duration="5748000" />
+      <workItem from="1745555179105" duration="11694000" />
+      <workItem from="1745684780192" duration="18205000" />
+      <workItem from="1746457421033" duration="28000" />
+      <workItem from="1747472491432" duration="14016000" />
+      <workItem from="1747667518373" duration="97281000" />
+      <workItem from="1748189799212" duration="41399000" />
+      <workItem from="1748530330693" duration="8273000" />
+      <workItem from="1748573436492" duration="40271000" />
+      <workItem from="1748750635065" duration="32101000" />
+      <workItem from="1748930260611" duration="3438000" />
+      <workItem from="1748971072691" duration="2828000" />
+      <workItem from="1749007046612" duration="22321000" />
+      <workItem from="1749040318020" duration="12536000" />
+      <workItem from="1749095025905" duration="19565000" />
+      <workItem from="1749284522758" duration="7384000" />
+      <workItem from="1749298567178" duration="12920000" />
+      <workItem from="1749350601490" duration="10230000" />
+      <workItem from="1749392311001" duration="15879000" />
+      <workItem from="1749453424572" duration="13886000" />
+      <workItem from="1749536069903" duration="665000" />
+      <workItem from="1749567577693" duration="11570000" />
+      <workItem from="1749620747607" duration="16846000" />
+      <workItem from="1749704907555" duration="9076000" />
+      <workItem from="1749792211121" duration="7989000" />
+      <workItem from="1749831137299" duration="76516000" />
+      <workItem from="1750137564864" duration="4856000" />
+      <workItem from="1750169525563" duration="7030000" />
+      <workItem from="1750228820775" duration="21753000" />
+      <workItem from="1750309180934" duration="13267000" />
+      <workItem from="1750396783063" duration="7158000" />
+      <workItem from="1750475897515" duration="27641000" />
+      <workItem from="1750561777394" duration="15523000" />
+      <workItem from="1750602592484" duration="12451000" />
+      <workItem from="1750656012135" duration="9928000" />
+      <workItem from="1750689320553" duration="9545000" />
+      <workItem from="1750740371624" duration="19175000" />
+      <workItem from="1751172066558" duration="20058000" />
+      <workItem from="1751213804297" duration="22933000" />
+      <workItem from="1751381224885" duration="4925000" />
+      <workItem from="1751426521579" duration="12953000" />
+      <workItem from="1751524012460" duration="8509000" />
+      <workItem from="1751592768436" duration="7933000" />
+      <workItem from="1751713408773" duration="89000" />
+      <workItem from="1751780565872" duration="14000" />
+      <workItem from="1751821767819" duration="882000" />
+      <workItem from="1751871810591" duration="1875000" />
+      <workItem from="1751901778681" duration="8178000" />
+      <workItem from="1751951045359" duration="6915000" />
+      <workItem from="1752035091446" duration="11329000" />
+      <workItem from="1752067806679" duration="11289000" />
+      <workItem from="1752117766771" duration="7993000" />
+      <workItem from="1752133562917" duration="7051000" />
+      <workItem from="1752212768080" duration="49291000" />
+      <workItem from="1752403380259" duration="16332000" />
+      <workItem from="1752463503412" duration="15537000" />
+      <workItem from="1752503031825" duration="28583000" />
+      <workItem from="1752588524055" duration="10343000" />
+      <workItem from="1752601518052" duration="18000" />
+      <workItem from="1752652730188" duration="16028000" />
+      <workItem from="1752721359302" duration="13616000" />
+      <workItem from="1752748345264" duration="11853000" />
+      <workItem from="1752798755279" duration="15157000" />
+      <workItem from="1752837004360" duration="726000" />
+      <workItem from="1752851565804" duration="7235000" />
+      <workItem from="1752886735137" duration="7581000" />
+      <workItem from="1752896865001" duration="1955000" />
+      <workItem from="1752918188103" duration="680000" />
+      <workItem from="1752920624768" duration="10097000" />
+      <workItem from="1752931340458" duration="11251000" />
+      <workItem from="1752977613004" duration="9391000" />
+      <workItem from="1752996189748" duration="22801000" />
+      <workItem from="1753061691064" duration="5448000" />
+      <workItem from="1753068520664" duration="475000" />
+      <workItem from="1753083999114" duration="76319000" />
+      <workItem from="1753327739070" duration="15977000" />
+      <workItem from="1753419567936" duration="60000" />
+      <workItem from="1753426185967" duration="2721000" />
+      <workItem from="1753464865042" duration="216000" />
+      <workItem from="1753542607558" duration="52382000" />
+      <workItem from="1753800626770" duration="1342000" />
+      <workItem from="1753803093421" duration="18491000" />
+      <workItem from="1753892882589" duration="42129000" />
+      <workItem from="1754015666206" duration="40599000" />
+      <workItem from="1754100201701" duration="16820000" />
+      <workItem from="1754191374661" duration="30530000" />
+      <workItem from="1754277086770" duration="3637000" />
+      <workItem from="1754281353713" duration="131000" />
+      <workItem from="1754289111471" duration="28030000" />
+      <workItem from="1754322063470" duration="8000" />
+      <workItem from="1754323227529" duration="1664000" />
+      <workItem from="1754326293897" duration="660000" />
+      <workItem from="1754364066942" duration="1192000" />
+      <workItem from="1754370664881" duration="334000" />
+      <workItem from="1754381994497" duration="793000" />
+      <workItem from="1754390512660" duration="130000" />
+      <workItem from="1756120725884" duration="31000" />
+      <workItem from="1756711452057" duration="440000" />
+      <workItem from="1756711895913" duration="6412000" />
+      <workItem from="1756789789665" duration="570000" />
+      <workItem from="1758464479095" duration="1439000" />
+      <workItem from="1758515178815" duration="6821000" />
+      <workItem from="1758564107358" duration="537000" />
+      <workItem from="1758637300263" duration="35000" />
+      <workItem from="1758813795078" duration="18802000" />
+      <workItem from="1758904159268" duration="13454000" />
+      <workItem from="1759032600295" duration="9496000" />
+      <workItem from="1759044700610" duration="15889000" />
+      <workItem from="1759134432717" duration="296000" />
+      <workItem from="1759134987836" duration="394000" />
+      <workItem from="1759135844965" duration="4955000" />
+      <workItem from="1760002100628" duration="43000" />
+      <workItem from="1760008440090" duration="1354000" />
+      <workItem from="1760009862492" duration="149000" />
+      <workItem from="1760503517837" duration="1490000" />
+      <workItem from="1760505135692" duration="44848000" />
+      <workItem from="1760945501643" duration="700000" />
+      <workItem from="1760946212281" duration="18749000" />
+      <workItem from="1761023417676" duration="9938000" />
+      <workItem from="1761066045414" duration="36349000" />
+      <workItem from="1761281061472" duration="14879000" />
+      <workItem from="1761809693864" duration="16416000" />
+      <workItem from="1761841747096" duration="27427000" />
+      <workItem from="1761998561138" duration="44138000" />
+      <workItem from="1762130660942" duration="125000" />
+      <workItem from="1762180385291" duration="3520000" />
+      <workItem from="1762185900728" duration="100000" />
+      <workItem from="1762186050666" duration="585000" />
+      <workItem from="1762186701165" duration="1633000" />
+      <workItem from="1762328983190" duration="4100000" />
+      <workItem from="1762410699451" duration="4573000" />
+      <workItem from="1762415703157" duration="18825000" />
+      <workItem from="1762847497586" duration="460000" />
+      <workItem from="1762847968647" duration="3829000" />
+      <workItem from="1763055794201" duration="1389000" />
+      <workItem from="1763996004411" duration="564000" />
+      <workItem from="1765639189052" duration="40000" />
+      <workItem from="1766116877135" duration="3910000" />
+      <workItem from="1766130933683" duration="1817000" />
+      <workItem from="1766133318388" duration="6069000" />
+      <workItem from="1766156321659" duration="40000" />
+      <workItem from="1770569648207" duration="974000" />
+      <workItem from="1770713613448" duration="4014000" />
+      <workItem from="1770801450458" duration="668000" />
+      <workItem from="1771176721920" duration="31000" />
+      <workItem from="1771851563576" duration="1236000" />
+      <workItem from="1771853009537" duration="11000" />
+      <workItem from="1771923609646" duration="10000" />
+      <workItem from="1771930863774" duration="194000" />
+      <workItem from="1772632928858" duration="12784000" />
+      <workItem from="1772680798828" duration="5462000" />
+      <workItem from="1772719344351" duration="12156000" />
+      <workItem from="1772768735848" duration="2877000" />
+      <workItem from="1772815449316" duration="3712000" />
+      <workItem from="1772904883082" duration="1090000" />
+      <workItem from="1772956665901" duration="7826000" />
+      <workItem from="1772984197747" duration="6020000" />
+      <workItem from="1773037548440" duration="6994000" />
+      <workItem from="1773064806065" duration="328000" />
+      <workItem from="1773065855072" duration="5602000" />
+      <workItem from="1773078033654" duration="28000" />
+      <workItem from="1773078128273" duration="2112000" />
+      <workItem from="1773123068806" duration="25618000" />
+      <workItem from="1773207567643" duration="18472000" />
+      <workItem from="1773240939529" duration="5885000" />
+      <workItem from="1773292746861" duration="14195000" />
+      <workItem from="1773320271357" duration="5140000" />
+      <workItem from="1773325569283" duration="3377000" />
+      <workItem from="1773330666857" duration="9658000" />
+      <workItem from="1773379614963" duration="938000" />
+      <workItem from="1773380571417" duration="33000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.log" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$pre_process_data.coverage" NAME="pre_process_data Coverage Results" MODIFIED="1749402038817" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Re-DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$5_23.coverage" NAME="5.23 Coverage Results" MODIFIED="1735203030014" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$prepare_simulate_data__1_.coverage" NAME="prepare_simulate_data (1) Coverage Results" MODIFIED="1743230831562" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_reward_data_520.coverage" NAME="prepare_train_stage_reward_data_520 Coverage Results" MODIFIED="1751185535537" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$629.coverage" NAME="629 Coverage Results" MODIFIED="1751129805218" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_reward_docred.coverage" NAME="prepare_train_stage_reward_docred Coverage Results" MODIFIED="1761234558132" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$111.coverage" NAME="111 Coverage Results" MODIFIED="1745429449513" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_reward_data_.coverage" NAME="prepare_train_stage_reward_data  Coverage Results" MODIFIED="1745730476633" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$util_diverse_context_retrieval.coverage" NAME="util_diverse_context_retrieval Coverage Results" MODIFIED="1707372644626" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$data_constrcut.coverage" NAME="data_constrcut Coverage Results" MODIFIED="1748102859674" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$model_download.coverage" NAME="model_download Coverage Results" MODIFIED="1758817031431" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_vanilla.coverage" NAME="prepare_train_stage_simulate_data_vanilla Coverage Results" MODIFIED="1752929885732" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$inference_llm.coverage" NAME="inference_llm Coverage Results" MODIFIED="1735057455174" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$6_7.coverage" NAME="6.7 Coverage Results" MODIFIED="1752293939505" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$gather_facts.coverage" NAME="gather_facts Coverage Results" MODIFIED="1754295206052" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Re-DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_reward_data_co.coverage" NAME="prepare_train_stage_reward_data_co Coverage Results" MODIFIED="1752307051748" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$f1.coverage" NAME="f1 Coverage Results" MODIFIED="1751439197844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$721.coverage" NAME="721 Coverage Results" MODIFIED="1753030518594" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$gather_facts_for_test.coverage" NAME="gather_facts_for_test Coverage Results" MODIFIED="1711714233269" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_data.coverage" NAME="prepare_train_stage_data Coverage Results" MODIFIED="1745730580232" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_wo_evi_id.coverage" NAME="prepare_train_stage_simulate_data_wo_evi_id Coverage Results" MODIFIED="1753272390866" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$gather_facts.coverage" NAME="gather_facts Coverage Results" MODIFIED="1705288115252" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$8_4.coverage" NAME="8.4 Coverage Results" MODIFIED="1754295358615" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$prepare_simulate_data.coverage" NAME="prepare_simulate_data Coverage Results" MODIFIED="1773328753252" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$statistics_of_docred.coverage" NAME="statistics of docred Coverage Results" MODIFIED="1735212169569" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$preprocess_docs.coverage" NAME="preprocess_docs Coverage Results" MODIFIED="1773336436680" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$util_eval_probout_llm.coverage" NAME="util_eval_probout_llm Coverage Results" MODIFIED="1734230441830" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$llm_ebedding.coverage" NAME="llm_ebedding Coverage Results" MODIFIED="1734268965517" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$run_relation.coverage" NAME="run_relation Coverage Results" MODIFIED="1758907135791" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_simulate_docred_only_action.coverage" NAME="prepare_train_stage_simulate_docred_only_action Coverage Results" MODIFIED="1761845107942" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$prompt_construct.coverage" NAME="prompt_construct Coverage Results" MODIFIED="1772986529014" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data__1_.coverage" NAME="prepare_train_stage_simulate_data (1) Coverage Results" MODIFIED="1745831388982" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$rel_pro.coverage" NAME="rel_pro Coverage Results" MODIFIED="1773237372767" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$6_17.coverage" NAME="6.17 Coverage Results" MODIFIED="1753641862112" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$split.coverage" NAME="split Coverage Results" MODIFIED="1748783992216" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$util_eval_probout_copy.coverage" NAME="util_eval_probout_copy Coverage Results" MODIFIED="1722356768581" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$sim_cal.coverage" NAME="sim_cal Coverage Results" MODIFIED="1734270852921" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_simulate_docred_entity_only_action_P17.coverage" NAME="prepare_train_stage_simulate_docred_entity_only_action_P17 Coverage Results" MODIFIED="1761894202496" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$gather_facts_for_test.coverage" NAME="gather_facts_for_test Coverage Results" MODIFIED="1718036655825" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$gather_facts.coverage" NAME="gather_facts Coverage Results" MODIFIED="1712134864717" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$add_list.coverage" NAME="add_list Coverage Results" MODIFIED="1734534405873" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_evi.coverage" NAME="prepare_train_stage_simulate_data_evi Coverage Results" MODIFIED="1753638925409" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$moderation.coverage" NAME="moderation Coverage Results" MODIFIED="1714390956755" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$test_file.coverage" NAME="test_file Coverage Results" MODIFIED="1702024913564" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$test_file.coverage" NAME="test_file Coverage Results" MODIFIED="1717692577510" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_relation_data_superclass.coverage" NAME="prepare_train_stage_relation_data_superclass Coverage Results" MODIFIED="1760956462616" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$prepare_reward_data__1_.coverage" NAME="prepare_reward_data (1) Coverage Results" MODIFIED="1772965117506" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/REPLM_main$gather_facts.coverage" NAME="gather_facts Coverage Results" MODIFIED="1701152846117" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$refine_data.coverage" NAME="refine_data Coverage Results" MODIFIED="1773220350411" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$cal_f1.coverage" NAME="cal_f1 Coverage Results" MODIFIED="1754129188528" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$gather_facts.coverage" NAME="gather_facts Coverage Results" MODIFIED="1718036374016" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$run_explore_test.coverage" NAME="run_explore_test Coverage Results" MODIFIED="1762445878108" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$wiki_id.coverage" NAME="wiki_id Coverage Results" MODIFIED="1733834444174" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/REPLM_main$get_doc_embeddings.coverage" NAME="get_doc_embeddings Coverage Results" MODIFIED="1701227971399" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_wo_evi_co_new.coverage" NAME="prepare_train_stage_simulate_data_wo_evi_co_new Coverage Results" MODIFIED="1754208310750" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$train.coverage" NAME="train Coverage Results" MODIFIED="1745511243934" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_simulate_docred_entity_only_action__1_.coverage" NAME="prepare_train_stage_simulate_docred_entity_only_action (1) Coverage Results" MODIFIED="1761998982414" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$rel_to_id.coverage" NAME="rel_to_id Coverage Results" MODIFIED="1760973047870" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$test_for_docre.coverage" NAME="test_for_docre Coverage Results" MODIFIED="1704858835098" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$parallel.coverage" NAME="parallel Coverage Results" MODIFIED="1717252372315" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_wo_evi_7_31.coverage" NAME="prepare_train_stage_simulate_data_wo_evi_7.31 Coverage Results" MODIFIED="1753944725879" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$util_eval_result.coverage" NAME="util_eval_result Coverage Results" MODIFIED="1736500393206" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$add.coverage" NAME="add Coverage Results" MODIFIED="1704870749275" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_relation_data.coverage" NAME="prepare_train_stage_relation_data Coverage Results" MODIFIED="1758818882610" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$model_down.coverage" NAME="model_down Coverage Results" MODIFIED="1747473367113" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/checkpoints" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$run_explore.coverage" NAME="run_explore Coverage Results" MODIFIED="1754320653043" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$rel_to_id.coverage" NAME="rel_to_id Coverage Results" MODIFIED="1751439163652" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$preprocess_docs.coverage" NAME="preprocess_docs Coverage Results" MODIFIED="1723512800801" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/CDR_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$prepare_train_stage_reward_data_.coverage" NAME="prepare_train_stage_reward_data  Coverage Results" MODIFIED="1745426860723" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_reward_data_8_1.coverage" NAME="prepare_train_stage_reward_data_8.1 Coverage Results" MODIFIED="1754299690627" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_wo_evi_co.coverage" NAME="prepare_train_stage_simulate_data_wo_evi_co Coverage Results" MODIFIED="1752415675652" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$test.coverage" NAME="test Coverage Results" MODIFIED="1704264487793" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$prepare_train_data.coverage" NAME="prepare_train_data Coverage Results" MODIFIED="1743309560715" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$prepare_sft_data__1_.coverage" NAME="prepare_sft_data (1) Coverage Results" MODIFIED="1743045063693" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$embedding_gpt.coverage" NAME="embedding_gpt Coverage Results" MODIFIED="1717385961260" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$model_download.coverage" NAME="model_download Coverage Results" MODIFIED="1756721750520" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$test_file__1_.coverage" NAME="test_file (1) Coverage Results" MODIFIED="1702025389571" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$run_relation_hc.coverage" NAME="run_relation_hc Coverage Results" MODIFIED="1760971446023" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$extract_relations.coverage" NAME="extract_relations Coverage Results" MODIFIED="1714203610095" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$inter_evidence.coverage" NAME="inter_evidence Coverage Results" MODIFIED="1748880577128" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_wo_evi_new.coverage" NAME="prepare_train_stage_simulate_data_wo_evi_new Coverage Results" MODIFIED="1753944664117" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$args.coverage" NAME="args Coverage Results" MODIFIED="1717916426690" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$statistics_of_docred.coverage" NAME="statistics of docred Coverage Results" MODIFIED="1703151997144" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$util_eval_probout_llm_llama3.coverage" NAME="util_eval_probout_llm_llama3 Coverage Results" MODIFIED="1748105435099" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$test.coverage" NAME="test Coverage Results" MODIFIED="1707801705737" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$f1.coverage" NAME="f1 Coverage Results" MODIFIED="1761154708325" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$gather_facts_for_test.coverage" NAME="gather_facts_for_test Coverage Results" MODIFIED="1703148651530" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$prepare_test_data.coverage" NAME="prepare_test_data Coverage Results" MODIFIED="1744010245676" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/REPLM_main$extract_relations.coverage" NAME="extract_relations Coverage Results" MODIFIED="1701235145554" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$relation_aware.coverage" NAME="relation_aware Coverage Results" MODIFIED="1706884238101" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$rel_des.coverage" NAME="rel_des Coverage Results" MODIFIED="1734534475297" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$fuzzy_match.coverage" NAME="fuzzy_match Coverage Results" MODIFIED="1733834497052" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$test_for_rebel.coverage" NAME="test_for_rebel Coverage Results" MODIFIED="1705391246891" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$util_eval_probout.coverage" NAME="util_eval_probout Coverage Results" MODIFIED="1714310295126" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$620.coverage" NAME="620 Coverage Results" MODIFIED="1750353023171" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$util_eval_probout.coverage" NAME="util_eval_probout Coverage Results" MODIFIED="1705680943922" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$sim_cal.coverage" NAME="sim_cal Coverage Results" MODIFIED="1704783871540" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$1_21.coverage" NAME="1.21 Coverage Results" MODIFIED="1705851327642" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$10_21.coverage" NAME="10.21 Coverage Results" MODIFIED="1760983959264" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$8_1.coverage" NAME="8.1 Coverage Results" MODIFIED="1722495837727" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$get_doc_embeddings.coverage" NAME="get_doc_embeddings Coverage Results" MODIFIED="1703654388534" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$gather_facts__1_.coverage" NAME="gather_facts (1) Coverage Results" MODIFIED="1711710267460" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Re-DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$1_21.coverage" NAME="1.21 Coverage Results" MODIFIED="1735030775579" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$evaluate.coverage" NAME="evaluate Coverage Results" MODIFIED="1748536186809" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$preprocess_docs__1_.coverage" NAME="preprocess_docs (1) Coverage Results" MODIFIED="1773326576103" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$util_diverse_context_retrieval.coverage" NAME="util_diverse_context_retrieval Coverage Results" MODIFIED="1748103723072" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prompt_construct.coverage" NAME="prompt_construct Coverage Results" MODIFIED="1761845091365" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$extract_relations.coverage" NAME="extract_relations Coverage Results" MODIFIED="1743145559509" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$1_20.coverage" NAME="1.20 Coverage Results" MODIFIED="1705824957021" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_simulate_docred.coverage" NAME="prepare_train_stage_simulate_docred Coverage Results" MODIFIED="1761155235279" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$prepare_sft_data.coverage" NAME="prepare_sft_data Coverage Results" MODIFIED="1741936417702" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$sim_cal_and.coverage" NAME="sim_cal_and Coverage Results" MODIFIED="1711458018909" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$716.coverage" NAME="716 Coverage Results" MODIFIED="1754230672993" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$test_12_19.coverage" NAME="test_12_19 Coverage Results" MODIFIED="1734541028785" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$tools.coverage" NAME="tools Coverage Results" MODIFIED="1722307641132" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$add_list.coverage" NAME="add_list Coverage Results" MODIFIED="1703657545698" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$gather_facts.coverage" NAME="gather_facts Coverage Results" MODIFIED="1773336457417" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_reward_data.coverage" NAME="prepare_train_stage_reward_data Coverage Results" MODIFIED="1753704378677" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$agent.coverage" NAME="agent Coverage Results" MODIFIED="1761901001257" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/reasoners/kbqa" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$util_prompt_dataset.coverage" NAME="util_prompt_dataset Coverage Results" MODIFIED="1702973845522" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$test.coverage" NAME="test Coverage Results" MODIFIED="1714396045082" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$run_explore.coverage" NAME="run_explore Coverage Results" MODIFIED="1762420525303" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$relation_retrieval.coverage" NAME="relation_retrieval Coverage Results" MODIFIED="1735203403876" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$download.coverage" NAME="download Coverage Results" MODIFIED="1734058647759" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$extract_relations.coverage" NAME="extract_relations Coverage Results" MODIFIED="1705903756901" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$util_eval_probout.coverage" NAME="util_eval_probout Coverage Results" MODIFIED="1711732811881" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$run_explore_relation.coverage" NAME="run_explore_relation Coverage Results" MODIFIED="1751438509204" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$search.coverage" NAME="search Coverage Results" MODIFIED="1704534153694" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$cluster_rel.coverage" NAME="cluster_rel Coverage Results" MODIFIED="1734230437589" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$util_prompt_dataset__1_.coverage" NAME="util_prompt_dataset (1) Coverage Results" MODIFIED="1748240696881" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_620.coverage" NAME="prepare_train_stage_simulate_data_620 Coverage Results" MODIFIED="1751132085904" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$merge.coverage" NAME="merge Coverage Results" MODIFIED="1748849429678" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util_evi" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$get_doc_embeddings.coverage" NAME="get_doc_embeddings Coverage Results" MODIFIED="1711712785887" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Re-DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$sim_cal.coverage" NAME="sim_cal Coverage Results" MODIFIED="1707578727303" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$test_for_docre.coverage" NAME="test_for_docre Coverage Results" MODIFIED="1716629292884" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$agent.coverage" NAME="agent Coverage Results" MODIFIED="1752557582338" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/reasoners/kbqa" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$preprocess_docs.coverage" NAME="preprocess_docs Coverage Results" MODIFIED="1711709945891" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Re-DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$evaluation.coverage" NAME="evaluation Coverage Results" MODIFIED="1707299064203" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_wo_evi.coverage" NAME="prepare_train_stage_simulate_data_wo_evi Coverage Results" MODIFIED="1753612423379" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$prepare_train_stage_data.coverage" NAME="prepare_train_stage_data Coverage Results" MODIFIED="1745425229889" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL$test_.coverage" NAME="test_ Coverage Results" MODIFIED="1705680939837" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../../downloads" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$prepare_train_stage_reward_docred.coverage" NAME="prepare_train_stage_reward_docred Coverage Results" MODIFIED="1772818372737" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$6_7__1_.coverage" NAME="6.7 (1) Coverage Results" MODIFIED="1750005807943" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/MCTS_DocRE$prepare_relation_data.coverage" NAME="prepare_relation_data Coverage Results" MODIFIED="1773328578695" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$read_gc.coverage" NAME="read_gc Coverage Results" MODIFIED="1734535748727" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$evidence_completion.coverage" NAME="evidence_completion Coverage Results" MODIFIED="1748838246746" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_rd$relation_retrieval.coverage" NAME="relation_retrieval Coverage Results" MODIFIED="1711714903778" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_mcts$prepare_train_stage_relation_data_1022.coverage" NAME="prepare_train_stage_relation_data_1022 Coverage Results" MODIFIED="1761119198190" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$util_prompt_dataset.coverage" NAME="util_prompt_dataset Coverage Results" MODIFIED="1748103780536" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/REPLM_main$preprocess_docs.coverage" NAME="preprocess_docs Coverage Results" MODIFIED="1701009265258" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/DocRED_preprocess" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$statistic_token.coverage" NAME="statistic_token Coverage Results" MODIFIED="1722494841107" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_520.coverage" NAME="prepare_train_stage_simulate_data_520 Coverage Results" MODIFIED="1750095837772" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log___aotodl$prepare_train_stage_simulate_data_wo_evi_718.coverage" NAME="prepare_train_stage_simulate_data_wo_evi_718 Coverage Results" MODIFIED="1752859140980" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/util" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$search.coverage" NAME="search Coverage Results" MODIFIED="1735203421278" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DocRE_ICL_log$API.coverage" NAME="API Coverage Results" MODIFIED="1724084256672" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
